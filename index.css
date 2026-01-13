@@ -4,34 +4,26 @@
     box-sizing: border-box;
 }
 body{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    grid-template-areas: "navbar navbar navbar navbar"
-    "videocontainer videocontainer videocontainer suggestions"
-    "comments comments comments suggestions";
+    background-color: rgba(0, 0, 0, 0.895);
+    display: flex;
+    align-content: center;
+    justify-content: center;
     gap: 10px; 
 }
-.navbar{
-    grid-area: navbar;
-    background-color: lightgray;
-    height: 50px;
-}
 .videocontainer{
-    grid-area: videocontainer;
     background-color: black;
-    height: 70vh;
+    height: auto;
+    width: 100%;
+    aspect-ratio: 16/8;
+    max-width: 1000px;
     position: relative;
+    margin-top: 8%;
     display: flex;
     justify-content: center;
 }
-.suggestions{
-    grid-area: suggestions;
-    background-color: lightgreen;
-}
-.comments{
-    grid-area: comments;
-    background-color: lightcoral;
-    height: 500px;
+video{
+    height: 100%;
+    width: 100%;
 }
 #thumbnail{
     position: absolute;
@@ -79,7 +71,7 @@ button{
     color: white;
     font-size: 14px;
 }
-.controls #seperator{
+#seperator{
     margin: 0 5px;
     font-size: 16px;
     font-family: "Open sans";
@@ -108,8 +100,8 @@ button{
     right: -10px;
     top: 50%;
     transform: translateY(-50%);
-    width: 20px;
-    height: 20px;
+    width: 18px;
+    height: 18px;
     background-color: red;
     border-radius: 50%;
     transition: right 0.1s linear;
@@ -148,16 +140,16 @@ button{
     appearance: none;
     width: 100%;
     height: 8px;
-    background-color: linear-gradient(to right, red 0%, red var(--value), lightgray 100%);
+    background: linear-gradient(to right, white 0%, white var(--value), rgb(115, 115, 115) var(--value), rgb(115, 115, 115) 100%);
     border-radius: 5px;
     outline: none;
 }
 #volume::-webkit-slider-thumb{
     -webkit-appearance: none;
     appearance: none;
-    width: 20px;
-    height: 20px;
-    background: red;
+    width: 17px;
+    height: 17px;
+    background: white;
     border-radius: 50%;
     cursor: pointer;
     position: relative;
